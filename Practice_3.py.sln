@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Practice_3.py", "Practice_3.py\Practice_3.py.pyproj", "{A98AA368-8AE8-45AF-B140-B21C4FE71B06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A98AA368-8AE8-45AF-B140-B21C4FE71B06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A98AA368-8AE8-45AF-B140-B21C4FE71B06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {67C62609-B870-413A-BD4C-22AE87493827}
+	EndGlobalSection
+EndGlobal
